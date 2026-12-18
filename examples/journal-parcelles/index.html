@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Journal local de notes agricoles et parcelles, sans compte ni conseil agronomique.">
+    <title>Journal de parcelles — local</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Outil local · gratuit · sans compte</p>
+        <h1>Journal de parcelles</h1>
+        <p>Consignez vos observations et travaux à partir de vos propres informations. Cet outil ne formule pas de recommandations agricoles.</p>
+      </header>
+
+      <section class="panel" aria-labelledby="add-heading">
+        <h2 id="add-heading">Nouvel enregistrement</h2>
+        <form id="record-form">
+          <label>Date
+            <input name="date" type="date" required>
+          </label>
+          <label>Repère de parcelle (évitez les adresses précises)
+            <input name="parcel" maxlength="80" autocomplete="off" required>
+          </label>
+          <label>Type
+            <select name="activity">
+              <option>Observation</option>
+              <option>Semis</option>
+              <option>Irrigation</option>
+              <option>Récolte</option>
+              <option>Entretien</option>
+              <option>Autre</option>
+            </select>
+          </label>
+          <label class="wide">Note
+            <textarea name="note" rows="3" maxlength="500" required></textarea>
+          </label>
+          <button type="submit">Ajouter au journal</button>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="log-heading">
+        <div class="section-heading">
+          <h2 id="log-heading">Historique (plus récent d’abord)</h2>
+          <button id="export-csv" class="secondary" type="button" disabled>Exporter en CSV</button>
+        </div>
+        <p id="status" role="status" aria-live="polite"></p>
+        <ul id="record-list" class="record-list"></ul>
+      </section>
+
+      <footer>
+        <p>Les données restent en mémoire et disparaissent à la fermeture ou à l’actualisation. L’outil ne recommande pas de semis, traitements, intrants ou pratiques; vérifiez les conseils et règles auprès de sources locales qualifiées.</p>
+      </footer>
+    </main>
+    <script src="../../src/field-log.js"></script>
+    <script src="../../src/app.js"></script>
+  </body>
+</html>

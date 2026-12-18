@@ -1,12 +1,10 @@
 # Métiers — Agriculture, Pêche & Forêt
 
-Outils de suivi pour les activités agricoles, halieutiques et forestières.
-
 **Catégorie :** Logiciel  
-**Couverture :** Agriculteurs, éleveurs, pêcheurs, apiculteurs et sylviculteurs
+**Couverture :** Journal de parcelles et notes de terrain manuelles
 
-## Pistes prévues
+## Outil disponible
 
-- Parcelles, troupeaux, météo et intrants
+- `examples/journal-parcelles/` : notes datées, tri chronologique et export CSV local.
 
-Ce dépôt contient un squelette de démarrage. Les pistes ci-dessus ne sont pas des fonctionnalités implémentées.
+Il ne calcule pas de calendrier cultural, rendement, diagnostic ni conseil d’intrants. Les données restent en mémoire et ne sont pas sauvegardées après fermeture. Voir [`GUIDE-JOURNAL-PARCELLES.md`](GUIDE-JOURNAL-PARCELLES.md).

@@ -1,0 +1,44 @@
+:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #172033;
+  background: #f3f6f2;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(940px, calc(100% - 2rem)); margin: 2rem auto; }
+header { margin-bottom: 1.5rem; }
+.eyebrow { color: #3e654a; font-weight: 700; }
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); }
+.panel { padding: 1.25rem; margin: 1rem 0; background: #fff; border: 1px solid #d5e0d3; border-radius: 12px; }
+h2 { margin-top: 0; }
+form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+label { display: grid; gap: .35rem; font-weight: 650; }
+input, select, textarea { width: 100%; min-height: 2.7rem; padding: .5rem; border: 1px solid #829582; border-radius: 6px; font: inherit; }
+textarea { resize: vertical; }
+.wide { grid-column: span 2; }
+button { min-height: 2.7rem; padding: .55rem .85rem; border: 0; border-radius: 6px; color: #fff; background: #27623a; font: inherit; font-weight: 700; cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #e6a23c; outline-offset: 2px; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+.secondary { color: #245b35; background: #e8f3e8; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.section-heading h2 { margin-bottom: 0; }
+#status { min-height: 1.5em; color: #234b36; }
+.record-list { display: grid; gap: .7rem; padding: 0; list-style: none; }
+.record { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem; border: 1px solid #d5e0d3; border-radius: 8px; }
+.record h3, .record p { margin: 0; }
+.record p, .empty-state, footer { color: #536b58; }
+.remove-button { color: #8a1f2c; background: #fff0f1; }
+footer { margin: 1.5rem 0; font-size: .95rem; }
+
+@media (max-width: 650px) {
+  main { width: min(100% - 1rem, 940px); margin: 1rem auto; }
+  .record { align-items: stretch; flex-direction: column; }
+}
+
+@media (max-width: 430px) {
+  form { grid-template-columns: 1fr; }
+  .wide { grid-column: auto; }
+  .section-heading { align-items: stretch; flex-direction: column; }
+}
